@@ -1,0 +1,25 @@
+# Build artifacts
+build/
+build-asan/
+src/*.o
+tests/unit/*.o
+unit
+db_engine
+
+# Database files
+*.db
+*.journal
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*~
+
+# Misc
+core
+core.*
+
+# Private prep notes - never commit
+_private/
